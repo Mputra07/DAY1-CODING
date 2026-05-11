@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Website Saya</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+  <h2>Demi</h2>
+  <div class="menu">
+    <a href="#about">Tentang</a>
+    <a href="#skills">Skill</a>
+    <a href="#contact">Kontak</a>
+  </div>
+</nav>
+<section class="hero">
+    <div class="container">
+      <img
+        src="makima-devil-chainsaw-man-3840x2160-15442.jpg"
+        alt="Foto profil"
+        class="profile"
+      >
+
+      <h1>profile putra</h1>
+      <p>Saya sedang belajar membuat website dengan HTML, CSS, dan JavaScript.</p>
+
+      <button id="btnKontak">Kontak Saya</button>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <h2>Tentang Saya</h2>
+    <p>
+      Saya sedang belajar coding dan ingin bisa membuat website yang rapi,
+      modern, dan interaktif.
+    </p>
+  </section>
+
+  <section class="skills" id="skills">
+    <h2>Skill yang Sedang Dipelajari</h2>
+    <ul>
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>JavaScript</li>
+    </ul>
+  </section>
+  <section class="contact" id="contact">
+  <h2>Kontak</h2>
+
+  <input type="text" id="nama" placeholder="Nama kamu">
+  <input type="email" id="email" placeholder="Email kamu">
+  <textarea id="pesan" placeholder="Tulis pesan"></textarea>
+
+  <button id="btnKirim">Kirim</button>
+</section>
+  <script>
+    document.getElementById("btnKontak").onclick = function () {
+      document.getElementById("contact").scrollIntoView({ behavior: "smooth" });
+    };
+    document.getElementById("btnKirim").onclick = function () {
+  const nama = document.getElementById("nama").value;
+  const email = document.getElementById("email").value;
+  const pesan = document.getElementById("pesan").value;
+
+  console.log("Nama:", nama);
+  console.log("Email:", email);
+  console.log("Pesan:", pesan);
+
+  alert("Pesan berhasil dikirim!");
+};
+  </script>
+ 
+</body>
+</html>
